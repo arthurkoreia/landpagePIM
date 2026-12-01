@@ -278,7 +278,7 @@ a { overflow-wrap: anywhere; }
  Conheça o trabalho da AAAC e descubra como ajudar cães e gatos a encontrarem um lar cheio de carinho.
  </p>
  <div class="acoes">
- <button class="secundario"onclick="document.getElem></button>
+ <button class="secundario" onclick="document.getElementById('secAnimais').scrollIntoView({behavior: 'smooth'});">Ver Animais</button>
  </div>
  </div>
  <img
